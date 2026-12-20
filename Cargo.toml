@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/unicron-coordinator","crates/unicron-daemon","crates/unicron-protocol"]
+resolver = "3"
